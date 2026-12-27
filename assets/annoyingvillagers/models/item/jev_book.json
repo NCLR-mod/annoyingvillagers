@@ -1,0 +1,133 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/book"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        16.71,
+        71.4,
+        -0.83
+      ],
+      "translation": [
+        4.5,
+        5.25,
+        0.25
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -138.97,
+        -58.12,
+        -140.96
+      ],
+      "translation": [
+        0,
+        6,
+        -2.75
+      ],
+      "scale": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -17.27,
+        26.59,
+        -25.81
+      ],
+      "translation": [
+        1.5,
+        5.75,
+        5.5
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        166.28,
+        -20.89,
+        -170.27
+      ],
+      "translation": [
+        -1,
+        5,
+        0.75
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "translation": [
+        1,
+        0,
+        2.75
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -174.48,
+        67.81,
+        163.71
+      ],
+      "translation": [
+        4.25,
+        3.25,
+        0
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        1.4
+      ]
+    },
+    "head": {
+      "rotation": [
+        180,
+        12,
+        180
+      ],
+      "scale": [
+        0.1,
+        0.1,
+        0.1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        14.77,
+        -83.67,
+        13.37
+      ],
+      "translation": [
+        -7.5,
+        3.25,
+        4.5
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        1.4
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/jev_glasses",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

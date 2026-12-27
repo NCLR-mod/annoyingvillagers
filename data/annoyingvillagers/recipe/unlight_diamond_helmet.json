@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " F ",
+    "FDF",
+    " F "
+  ],
+  "key": {
+    "F": "minecraft:flint",
+    "D": "minecraft:diamond_helmet"
+  },
+  "result": {
+    "id": "annoyingvillagers:unlight_diamond_helmet",
+    "count": 1
+  }
+}

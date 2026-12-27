@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/netherite_spear",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

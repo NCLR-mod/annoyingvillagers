@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/spear_axe",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

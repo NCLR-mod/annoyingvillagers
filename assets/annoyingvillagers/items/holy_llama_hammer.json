@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/holy_llama_hammer",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

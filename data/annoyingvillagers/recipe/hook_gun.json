@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:iron_ingot",
+    "minecraft:flint",
+    "minecraft:string",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "annoyingvillagers:hook_gun",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "annoyingvillagers:ruby"
+  },
+  "result": {
+    "id": "annoyingvillagers:ruby_chestplate",
+    "count": 1
+  }
+}

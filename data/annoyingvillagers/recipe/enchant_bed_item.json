@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:white_bed",
+    "minecraft:end_crystal",
+    "minecraft:enchanted_book",
+    "minecraft:nether_star"
+  ],
+  "result": {
+    "id": "annoyingvillagers:enchant_bed_item",
+    "count": 1
+  }
+}

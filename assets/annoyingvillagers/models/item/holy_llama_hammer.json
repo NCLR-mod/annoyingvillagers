@@ -1,0 +1,106 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/holy_llama_hammer"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        106.33,
+        64.6,
+        -98.56
+      ],
+      "translation": [
+        4.75,
+        7.25,
+        1.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        106.33,
+        64.6,
+        -98.56
+      ],
+      "translation": [
+        4.75,
+        7.25,
+        1.25
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        11.7,
+        75.98,
+        -28.86
+      ],
+      "translation": [
+        3,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        11.7,
+        75.98,
+        -28.86
+      ],
+      "translation": [
+        4.75,
+        3,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        55.5
+      ],
+      "translation": [
+        0,
+        3.75,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        26.75,
+        141.5,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "fixed": {
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    }
+  }
+}

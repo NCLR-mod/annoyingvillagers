@@ -1,0 +1,84 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/iron_twin_blade_katana"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -39,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -11,
+        2
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -39,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -11,
+        2
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -115,
+        20,
+        15
+      ],
+      "translation": [
+        7,
+        2.75,
+        -10.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -115,
+        12,
+        0
+      ],
+      "translation": [
+        7,
+        2.75,
+        -10.5
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -2.75,
+        -6,
+        0
+      ],
+      "scale": [
+        1,
+        0.75586,
+        0.63672
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        180,
+        -90,
+        180
+      ],
+      "translation": [
+        5.25,
+        -9,
+        0
+      ]
+    }
+  }
+}

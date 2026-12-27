@@ -1,0 +1,98 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/ladder"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -49.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.5,
+        -4.25
+      ],
+      "scale": [
+        1,
+        0.875,
+        0.75586
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -49.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.5,
+        -4.25
+      ],
+      "scale": [
+        1,
+        0.875,
+        0.75586
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -36.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -36.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        1.5,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        22.25,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        6.5,
+        4.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  }
+}

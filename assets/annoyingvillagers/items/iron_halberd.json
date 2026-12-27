@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/iron_halberd",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

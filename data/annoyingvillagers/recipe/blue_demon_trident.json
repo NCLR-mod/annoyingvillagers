@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "MMM",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:diamond_block",
+    "S": "annoyingvillagers:dark_netherite"
+  },
+  "result": {
+    "id": "annoyingvillagers:blue_demon_trident",
+    "count": 1
+  }
+}

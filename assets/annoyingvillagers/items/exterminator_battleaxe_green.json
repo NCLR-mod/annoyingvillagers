@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/exterminator_battleaxe_green",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

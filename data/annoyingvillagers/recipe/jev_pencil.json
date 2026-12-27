@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:stick",
+    "minecraft:gold_ingot",
+    "minecraft:black_dye"
+  ],
+  "result": {
+    "id": "annoyingvillagers:jev_pencil",
+    "count": 1
+  }
+}

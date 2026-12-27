@@ -1,0 +1,91 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/clow_sword"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -130.49,
+        -0.26,
+        -179.81
+      ],
+      "translation": [
+        0,
+        3.75,
+        1.25
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -130.49,
+        -0.26,
+        -179.81
+      ],
+      "translation": [
+        0,
+        3.75,
+        1.25
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -160,
+        0,
+        -175
+      ],
+      "translation": [
+        0.25,
+        5,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -160,
+        0,
+        -175
+      ],
+      "translation": [
+        0.25,
+        5,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -0.75,
+        -1.75,
+        0
+      ],
+      "scale": [
+        1,
+        0.79883,
+        0.84375
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -180,
+        87.25,
+        -180
+      ],
+      "translation": [
+        -1.5,
+        -1.75,
+        0
+      ]
+    }
+  }
+}

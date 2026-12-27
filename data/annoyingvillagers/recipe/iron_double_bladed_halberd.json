@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " MM",
+    "  S",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:iron_block",
+    "S": "annoyingvillagers:iron_halberd"
+  },
+  "result": {
+    "id": "annoyingvillagers:iron_double_bladed_halberd",
+    "count": 1
+  }
+}

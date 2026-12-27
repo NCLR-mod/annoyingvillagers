@@ -1,0 +1,108 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/purple_villager_knight_helmet_fix"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        40,
+        0,
+        0
+      ],
+      "translation": [
+        0.5,
+        1.75,
+        -0.75
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        50,
+        1,
+        0
+      ],
+      "translation": [
+        -0.5,
+        1.75,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_righthand": {
+      "translation": [
+        0,
+        3,
+        0.5
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "firstperson_lefthand": {
+      "translation": [
+        1,
+        3,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4,
+        -0.75
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -1,
+        -180,
+        0
+      ],
+      "translation": [
+        -1,
+        0.25,
+        0
+      ]
+    },
+    "head": {
+      "translation": [
+        1.6,
+        4.3,
+        1.85
+      ],
+      "scale": [
+        1.6,
+        1.62,
+        1.53
+      ]
+    },
+    "fixed": {
+      "translation": [
+        1.5,
+        1.5,
+        -2.75
+      ]
+    }
+  }
+}

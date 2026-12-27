@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:ladder"
+  ],
+  "result": {
+    "id": "annoyingvillagers:ladder",
+    "count": 1
+  }
+}

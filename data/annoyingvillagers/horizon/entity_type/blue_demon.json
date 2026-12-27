@@ -1,0 +1,14 @@
+{
+  "template": "minecraft:husk",
+  "attributes": {
+    "minecraft:max_health": 300.0,
+    "minecraft:movement_speed": 0.45,
+    "minecraft:attack_damage": 10.0,
+    "minecraft:follow_range": 64.0
+  },
+  "sounds": {
+    "ambient": "annoyingvillagers:blue_demon_say",
+    "hurt": "annoyingvillagers:blue_demon_say_phase_2_release",
+    "death": "annoyingvillagers:blue_demon_say_retreat"
+  }
+}

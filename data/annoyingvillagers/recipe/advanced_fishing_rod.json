@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:diamond",
+    "minecraft:string",
+    "minecraft:string"
+  ],
+  "result": {
+    "id": "annoyingvillagers:advanced_fishing_rod",
+    "count": 1
+  }
+}

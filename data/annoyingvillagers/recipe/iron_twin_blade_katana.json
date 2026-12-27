@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  M",
+    " S ",
+    "M  "
+  ],
+  "key": {
+    "M": "minecraft:iron_block",
+    "S": "minecraft:iron_sword"
+  },
+  "result": {
+    "id": "annoyingvillagers:iron_twin_blade_katana",
+    "count": 1
+  }
+}

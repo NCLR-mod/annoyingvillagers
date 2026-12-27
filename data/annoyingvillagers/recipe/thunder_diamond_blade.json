@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:diamond_block",
+    "S": "minecraft:lightning_rod"
+  },
+  "result": {
+    "id": "annoyingvillagers:thunder_diamond_blade",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:copper_block",
+    "S": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:woopie_the_sword",
+    "count": 1
+  }
+}

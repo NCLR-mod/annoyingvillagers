@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/green_villager_knight_helmet",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

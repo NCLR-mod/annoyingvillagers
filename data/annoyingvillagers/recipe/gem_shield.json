@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "IWI",
+    "WEW",
+    "IWI"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "W": "minecraft:oak_planks",
+    "E": "minecraft:emerald"
+  },
+  "result": {
+    "id": "annoyingvillagers:gem_shield",
+    "count": 1
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/crafting_table"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        48.5,
+        37.25,
+        0
+      ],
+      "translation": [
+        -5.75,
+        9.5,
+        2.5
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        48.5,
+        37.25,
+        0
+      ],
+      "translation": [
+        -5.25,
+        9.5,
+        2.5
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        20,
+        40,
+        0
+      ],
+      "translation": [
+        -9,
+        3.5,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        20,
+        40,
+        0
+      ],
+      "translation": [
+        -9,
+        3.5,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    },
+    "ground": {
+      "rotation": [
+        -45.5,
+        -40.5,
+        0
+      ],
+      "translation": [
+        0,
+        5.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        31.25,
+        -43.25,
+        0
+      ],
+      "translation": [
+        0,
+        7.25,
+        0
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1.75
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        23,
+        0
+      ],
+      "scale": [
+        3.75,
+        3.75,
+        3.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        -40.5,
+        0
+      ],
+      "translation": [
+        0,
+        4.5,
+        -1.5
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    }
+  }
+}

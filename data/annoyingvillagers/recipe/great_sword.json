@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MMM",
+    " S "
+  ],
+  "key": {
+    "M": "annoyingvillagers:dark_netherite",
+    "S": "minecraft:netherite_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:great_sword",
+    "count": 1
+  }
+}

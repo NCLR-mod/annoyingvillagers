@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "annoyingvillagers:ruby",
+    "S": "minecraft:gold_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:ruby_knight_sword",
+    "count": 1
+  }
+}

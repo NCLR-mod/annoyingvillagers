@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "annoyingvillagers:dark_netherite",
+    "S": "minecraft:tripwire_hook"
+  },
+  "result": {
+    "id": "annoyingvillagers:dnax_hooked_sword",
+    "count": 1
+  }
+}

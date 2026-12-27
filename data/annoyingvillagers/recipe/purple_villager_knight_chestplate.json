@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "III",
+    "IDI",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "D": "minecraft:purple_dye"
+  },
+  "result": {
+    "id": "annoyingvillagers:purple_villager_knight_chestplate",
+    "count": 1
+  }
+}

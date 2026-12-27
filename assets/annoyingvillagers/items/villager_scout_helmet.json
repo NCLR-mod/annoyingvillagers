@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/villager_scout_helmet",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

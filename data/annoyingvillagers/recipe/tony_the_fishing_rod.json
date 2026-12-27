@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:fishing_rod",
+    "minecraft:hay_block",
+    "minecraft:gold_ingot"
+  ],
+  "result": {
+    "id": "annoyingvillagers:tony_the_fishing_rod",
+    "count": 1
+  }
+}

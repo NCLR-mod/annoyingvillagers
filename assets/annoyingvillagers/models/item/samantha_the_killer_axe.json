@@ -1,0 +1,103 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/samantha_the_killer_axe"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -35,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3.25,
+        0.5
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -35,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3.25,
+        0.5
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -57.73,
+        -6.2,
+        -2.46
+      ],
+      "translation": [
+        1,
+        5,
+        0.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -57.73,
+        -6.2,
+        -2.46
+      ],
+      "translation": [
+        1,
+        5,
+        0.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        -101.22,
+        1.19,
+        179.6
+      ],
+      "translation": [
+        1,
+        4.25,
+        -11.5
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        90,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "M M",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:diamond_block",
+    "S": "minecraft:diamond_axe"
+  },
+  "result": {
+    "id": "annoyingvillagers:exterminator_battleaxe",
+    "count": 1
+  }
+}

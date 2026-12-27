@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LLL",
+    "LFL"
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "F": "minecraft:feather"
+  },
+  "result": {
+    "id": "annoyingvillagers:villager_scout_helmet",
+    "count": 1
+  }
+}

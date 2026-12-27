@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/heater_shield",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/red_axe",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

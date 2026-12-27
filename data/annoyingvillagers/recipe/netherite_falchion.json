@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    "MMM",
+    " S "
+  ],
+  "key": {
+    "M": "annoyingvillagers:dark_netherite",
+    "S": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "annoyingvillagers:netherite_falchion",
+    "count": 1
+  }
+}

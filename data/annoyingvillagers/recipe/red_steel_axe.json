@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "M M",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:iron_block",
+    "S": "annoyingvillagers:ruby"
+  },
+  "result": {
+    "id": "annoyingvillagers:red_steel_axe",
+    "count": 1
+  }
+}

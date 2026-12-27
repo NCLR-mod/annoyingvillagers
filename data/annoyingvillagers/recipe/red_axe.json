@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MM",
+    "MS",
+    " S"
+  ],
+  "key": {
+    "M": "minecraft:redstone_block",
+    "S": "minecraft:iron_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:red_axe",
+    "count": 1
+  }
+}

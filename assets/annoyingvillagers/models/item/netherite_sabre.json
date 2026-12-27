@@ -1,0 +1,118 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/netherite_sabre"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -46.31,
+        -0.36,
+        -0.39
+      ],
+      "translation": [
+        0,
+        2.75,
+        0.5
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -46.31,
+        -0.36,
+        -0.39
+      ],
+      "translation": [
+        0,
+        2.75,
+        0.5
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -160,
+        0,
+        -175
+      ],
+      "translation": [
+        0.25,
+        5,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -160,
+        0,
+        -175
+      ],
+      "translation": [
+        0.25,
+        5,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -2.5,
+        -2,
+        0
+      ],
+      "scale": [
+        1,
+        0.75,
+        0.70117
+      ]
+    },
+    "head": {
+      "rotation": [
+        -82.22,
+        1.19,
+        179.6
+      ],
+      "translation": [
+        1,
+        4.25,
+        -8.75
+      ],
+      "scale": [
+        1,
+        0.81641,
+        0.83984
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -2,
+        -1.75,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "annoyingvillagers:ruby",
+    "S": "annoyingvillagers:ruby"
+  },
+  "result": {
+    "id": "annoyingvillagers:ruby_sword",
+    "count": 1
+  }
+}

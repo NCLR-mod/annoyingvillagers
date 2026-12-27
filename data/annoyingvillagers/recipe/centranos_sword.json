@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:iron_block",
+    "S": "minecraft:diamond"
+  },
+  "result": {
+    "id": "annoyingvillagers:centranos_sword",
+    "count": 1
+  }
+}

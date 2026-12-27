@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:egg",
+    "minecraft:spider_eye",
+    "minecraft:fermented_spider_eye"
+  ],
+  "result": {
+    "id": "annoyingvillagers:poison_egg",
+    "count": 1
+  }
+}

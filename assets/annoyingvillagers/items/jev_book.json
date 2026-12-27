@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/jev_book",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

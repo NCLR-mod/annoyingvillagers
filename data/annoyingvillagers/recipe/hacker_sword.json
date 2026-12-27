@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  M",
+    " M ",
+    "S  "
+  ],
+  "key": {
+    "M": "minecraft:emerald_block",
+    "S": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:hacker_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/iron_double_bladed_halberd"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -57.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.75,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -57.5,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.75,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -155,
+        -1,
+        175
+      ],
+      "translation": [
+        9.75,
+        3.25,
+        -9.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -155,
+        1,
+        175
+      ],
+      "translation": [
+        9.75,
+        3.25,
+        -9.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        1.75,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -3,
+        -3,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "translation": [
+        3.25,
+        -3,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    }
+  }
+}

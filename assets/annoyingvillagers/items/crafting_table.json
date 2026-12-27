@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/crafting_table",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

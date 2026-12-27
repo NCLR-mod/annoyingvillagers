@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/iron_greataxe",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/earth_axe",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

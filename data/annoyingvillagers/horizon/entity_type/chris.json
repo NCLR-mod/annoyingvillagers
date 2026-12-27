@@ -1,0 +1,14 @@
+{
+  "template": "minecraft:husk",
+  "attributes": {
+    "minecraft:max_health": 50.0,
+    "minecraft:movement_speed": 0.35,
+    "minecraft:attack_damage": 6.0,
+    "minecraft:follow_range": 64.0
+  },
+  "sounds": {
+    "ambient": "annoyingvillagers:chris_say_on_spawn",
+    "hurt": "annoyingvillagers:chris_say_on_spawn",
+    "death": "annoyingvillagers:steve_say_on_death"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/tony_the_fishing_rod"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        70,
+        90,
+        -118
+      ],
+      "translation": [
+        7.5,
+        1.75,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -72,
+        -90,
+        -18
+      ],
+      "translation": [
+        -7.5,
+        1.75,
+        -1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        -69
+      ],
+      "translation": [
+        10,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -66,
+        -90,
+        0
+      ],
+      "translation": [
+        -1.5,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    },
+    "ground": {
+      "translation": [
+        -0.25,
+        0,
+        2.25
+      ],
+      "scale": [
+        0.3,
+        0.3,
+        0.3
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        -180,
+        0
+      ],
+      "translation": [
+        -2.75,
+        -2.75,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        1
+      ]
+    },
+    "head": {
+      "translation": [
+        3.75,
+        -8,
+        11.25
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    },
+    "fixed": {
+      "translation": [
+        3.25,
+        -3.25,
+        7.25
+      ],
+      "scale": [
+        0.75,
+        0.75,
+        1
+      ]
+    }
+  }
+}

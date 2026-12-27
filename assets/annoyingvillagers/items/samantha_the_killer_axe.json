@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/samantha_the_killer_axe",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

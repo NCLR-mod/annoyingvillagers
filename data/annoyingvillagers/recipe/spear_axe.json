@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MM",
+    "MS",
+    " S"
+  ],
+  "key": {
+    "M": "minecraft:iron_block",
+    "S": "minecraft:iron_axe"
+  },
+  "result": {
+    "id": "annoyingvillagers:spear_axe",
+    "count": 1
+  }
+}

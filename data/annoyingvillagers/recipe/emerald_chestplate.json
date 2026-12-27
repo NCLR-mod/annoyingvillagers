@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "minecraft:emerald_block"
+  },
+  "result": {
+    "id": "annoyingvillagers:emerald_chestplate",
+    "count": 1
+  }
+}

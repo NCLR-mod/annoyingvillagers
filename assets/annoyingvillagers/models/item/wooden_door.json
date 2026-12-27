@@ -1,0 +1,118 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/wooden_door"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        16,
+        -83,
+        0
+      ],
+      "translation": [
+        0.75,
+        -0.25,
+        -3.25
+      ],
+      "scale": [
+        1,
+        1,
+        2.86
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        16,
+        -83,
+        0
+      ],
+      "translation": [
+        0.75,
+        -0.25,
+        -3.25
+      ],
+      "scale": [
+        1,
+        1,
+        2.86
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -9,
+        6.5,
+        -34
+      ],
+      "translation": [
+        6.25,
+        -3.75,
+        -5.5
+      ],
+      "scale": [
+        1.04297,
+        0.96484,
+        0.56445
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -9,
+        6.5,
+        -34
+      ],
+      "translation": [
+        6.25,
+        -3.75,
+        -5.5
+      ],
+      "scale": [
+        1.04297,
+        0.96484,
+        0.56445
+      ]
+    },
+    "ground": {
+      "scale": [
+        1,
+        1,
+        2.62
+      ]
+    },
+    "gui": {
+      "translation": [
+        0.25,
+        -3.75,
+        0
+      ],
+      "scale": [
+        0.48,
+        0.48,
+        0.48
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        -18,
+        -9.25
+      ],
+      "scale": [
+        1,
+        1,
+        2.86
+      ]
+    },
+    "fixed": {
+      "translation": [
+        0,
+        -5,
+        -5
+      ],
+      "scale": [
+        1,
+        1,
+        2.86
+      ]
+    }
+  }
+}

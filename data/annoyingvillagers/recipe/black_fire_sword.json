@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " M ",
+    " M ",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:coal_block",
+    "S": "minecraft:blaze_rod"
+  },
+  "result": {
+    "id": "annoyingvillagers:black_fire_sword",
+    "count": 1
+  }
+}

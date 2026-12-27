@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/thunder_diamond_blade",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

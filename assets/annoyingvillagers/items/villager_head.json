@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/villager_head",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

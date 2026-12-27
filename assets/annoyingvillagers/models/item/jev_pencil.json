@@ -1,0 +1,103 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/jev_pencil"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "translation": [
+        2.5,
+        1.75,
+        -1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        0,
+        -46
+      ],
+      "translation": [
+        -2.75,
+        2,
+        -1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -65,
+        -65,
+        150
+      ],
+      "translation": [
+        -2.5,
+        4,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        55,
+        70,
+        85
+      ],
+      "translation": [
+        -2.5,
+        4,
+        1
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        -1,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        26,
+        0
+      ],
+      "translation": [
+        1.25,
+        -1,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        52,
+        -90,
+        0
+      ],
+      "translation": [
+        0.5,
+        1.5,
+        -11.5
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        90
+      ],
+      "translation": [
+        1,
+        1.5,
+        0.75
+      ]
+    }
+  }
+}

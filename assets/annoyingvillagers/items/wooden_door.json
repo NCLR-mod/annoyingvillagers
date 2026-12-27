@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/wooden_door",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

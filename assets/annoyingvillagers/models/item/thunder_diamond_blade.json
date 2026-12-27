@@ -1,0 +1,79 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/thunder_diamond_blade"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -45,
+        -90,
+        0
+      ],
+      "translation": [
+        0,
+        4.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -45,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        4.5,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -30,
+        -90,
+        0
+      ],
+      "translation": [
+        0,
+        3.5,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -30,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        3.5,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        -3.25,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        135,
+        90,
+        0
+      ],
+      "translation": [
+        0.25,
+        2.75,
+        -12.5
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/tony_the_fishing_rod",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

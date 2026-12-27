@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/legendary_sword",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/iron_twin_blade_katana",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

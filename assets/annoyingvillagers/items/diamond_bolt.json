@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/diamond_bolt",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

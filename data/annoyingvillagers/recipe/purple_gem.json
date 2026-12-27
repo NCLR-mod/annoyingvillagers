@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SRS",
+    "RDR",
+    "SRS"
+  ],
+  "key": {
+    "S": "minecraft:netherite_scrap",
+    "R": "annoyingvillagers:ruby",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "annoyingvillagers:purple_gem",
+    "count": 1
+  }
+}

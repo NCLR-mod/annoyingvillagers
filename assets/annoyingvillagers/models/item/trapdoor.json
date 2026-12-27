@@ -1,0 +1,108 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/trapdoor"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -30.51,
+        -0.04,
+        90.47
+      ],
+      "translation": [
+        -6.5,
+        -1,
+        -5
+      ],
+      "scale": [
+        0.74219,
+        1,
+        0.75391
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -30.51,
+        -0.04,
+        90.47
+      ],
+      "translation": [
+        -6.5,
+        -1,
+        -5
+      ],
+      "scale": [
+        0.74219,
+        1,
+        0.75391
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        41.25,
+        0,
+        -90.25
+      ],
+      "translation": [
+        3.5,
+        1.75,
+        2.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        41.25,
+        0,
+        -90.25
+      ],
+      "translation": [
+        3.5,
+        1.75,
+        2.5
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4.25,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        28.06,
+        44.1,
+        1.47
+      ],
+      "translation": [
+        0,
+        5.75,
+        0
+      ],
+      "scale": [
+        0.89453,
+        1,
+        0.9375
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        11.75,
+        0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        6.75
+      ]
+    }
+  }
+}

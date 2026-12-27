@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MSM",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:gold_block",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "annoyingvillagers:holy_llama_hammer",
+    "count": 1
+  }
+}

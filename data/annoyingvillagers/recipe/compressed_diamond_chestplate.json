@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "M M",
+    "MMM",
+    "MMM"
+  ],
+  "key": {
+    "M": "annoyingvillagers:compressed_diamond"
+  },
+  "result": {
+    "id": "annoyingvillagers:compressed_diamond_chestplate",
+    "count": 1
+  }
+}

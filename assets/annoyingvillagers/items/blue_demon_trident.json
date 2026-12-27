@@ -1,0 +1,9 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "annoyingvillagers:item/blue_demon_trident",
+    "model": {
+      "type": "annoyingvillagers:item3d"
+    }
+  }
+}

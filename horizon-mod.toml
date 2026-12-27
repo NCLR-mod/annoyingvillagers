@@ -1,0 +1,13 @@
+id = "annoyingvillagers"
+name = "烦人的村民"
+version = "0.1.0"
+description = "烦人的村民（Annoying Villagers）Horizon 移植版：先收录原模组全部 86 件非生物/非刷怪蛋物品，包含武器、盾牌、护甲、宝石材料、特殊道具、64x64 精绘图标、完整合成配方与右键技能。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "a9525b22aef765803afe0dfa308f7daec6f1c2e1a56386e31c0a0e3dd78c3ef0ee59177e8193c1ce69b6f66651d4a7ad6c8bee96ba0a5cfe3fbc70b3ce849e53"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

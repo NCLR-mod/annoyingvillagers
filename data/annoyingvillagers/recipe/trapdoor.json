@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:oak_trapdoor"
+  ],
+  "result": {
+    "id": "annoyingvillagers:trapdoor",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "MMM",
+    " S "
+  ],
+  "key": {
+    "M": "minecraft:netherite_block",
+    "S": "annoyingvillagers:dark_netherite"
+  },
+  "result": {
+    "id": "annoyingvillagers:giant_netherite_axe",
+    "count": 1
+  }
+}

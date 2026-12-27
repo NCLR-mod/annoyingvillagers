@@ -1,0 +1,598 @@
+{
+  "kick": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/weapon/kick",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      }
+    ]
+  },
+  "electrify": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:electrify_1",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      },
+      {
+        "name": "annoyingvillagers:electrify_2",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      },
+      {
+        "name": "annoyingvillagers:electrify_3",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      },
+      {
+        "name": "annoyingvillagers:electrify_4",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      },
+      {
+        "name": "annoyingvillagers:electrify_5",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      }
+    ]
+  },
+  "woopie_wind": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:woopie_wind",
+        "stream": false,
+        "volume": 0.75,
+        "attenuation_distance": 6
+      }
+    ]
+  },
+  "alex_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/alex/dammit_damit",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/alex/guess_what_youre_dead",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/alex/im_perfect_picture_perfect",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/alex/laughing",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/alex/no_youre_kidding_me",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/alex/you_will_now_be_punished",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "bbq_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/bbq/cococococ",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/bbq/cocococooccoc",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/bbq/cococoococococococoocococ",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "blue_demon_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/blue_demon/anyone_who_dare_toy_with_the_innocent",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/clever_monkey_but_not_clever_enough",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/conserve_your_energy",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/do_you_know",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/dont_get_cocky",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/electrify",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/fight_with_me",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/how_amusing_show_me_what_else_you_can_do",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/how_we_just_safe",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/i_pray_you_find_light_in_your_next_life",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/it_is_foolish_to_think_we_are_all_the_same",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/time_to_respawn_player",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/try_to_stop_me",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/you_are_indeed_prey_worthy_of_me",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/you_leave_your_back_side_defenseless_you_desire_to_fail",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/you_shall_protect_your_home",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/you_will_learn_first_hand_why_they_fear_me",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/blue_demon/your_strategy_is_impressive",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "blue_demon_say_trident_festival": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/blue_demon/trident_festival",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "blue_demon_say_phase_2_release": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/blue_demon/phase_2_release",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "blue_demon_say_retreat": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/blue_demon/the_world_will_be_able_to_recover_once_i_am_finished",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "chris_say_on_spawn": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/chris/chris_spawn",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "jev_say_on_spawn": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/jev/her_name_is_alex_and_she_is_my_master",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "jev_say_when_support_alex": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/jev/absolutely_whatever_you_say_master",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "jev_say_when_alex_second_phase": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/jev/master_what_should_we_do",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say_on_spawn": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/steve_on_spawn",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "angry_steve_say_on_spawn": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/angry_steve_on_spawn",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say_on_death": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/steve_on_death",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say_what": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/what",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say_i_not_believe": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/i_can_not_believe",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say_on_attack": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/steve_attack",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "steve_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/i_am_not_your_enemy",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/leave_now",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/please_i_will_again",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/screaming",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/steve_breath",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/this_end_now",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/we_can_reason",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/why_are_the_players_fighting",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/why_why_do_we_have_to_keep",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/you_can_settle_this",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/you_re_right_there",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "angry_steve_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/steve/angry_screaming",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/crazy_laughter",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/angry_steve_say_kill_you",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/steve/angry_steve_say_what_your_learn",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "villager_knights_say_on_fire": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/villager_knights/fire",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/destroy_them_fire",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "villager_knights_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/villager_knights/breath_and_say_long",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/breath_it_player",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/breath_and_say_long",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/destroy_that_player_make_him_suffer",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/i_i_want_to_know",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/i_want_to_fight_you",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/i_want_to_know_how_strong_a_player",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/it_simple_if_youre_player",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_knights/you_you_player",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "villager_scouts_say_on_fire": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/fire",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/fire_2",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/open_fire",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "villager_scouts_say": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/finish_him_quickly",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/take_him_down",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/scout_say_and_hurt",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/scout_say_long",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      },
+      {
+        "name": "annoyingvillagers:entity/villager_scouts/scout_say_stop_it",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  },
+  "black_fire": {
+    "sounds": [
+      {
+        "name": "annoyingvillagers:black_fire",
+        "volume": 0.75,
+        "attenuation_distance": 6,
+        "stream": false
+      }
+    ]
+  }
+}

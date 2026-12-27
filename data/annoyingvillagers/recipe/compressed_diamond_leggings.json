@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "MMM",
+    "M M",
+    "M M"
+  ],
+  "key": {
+    "M": "annoyingvillagers:compressed_diamond"
+  },
+  "result": {
+    "id": "annoyingvillagers:compressed_diamond_leggings",
+    "count": 1
+  }
+}

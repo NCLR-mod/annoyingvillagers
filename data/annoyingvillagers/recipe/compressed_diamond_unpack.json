@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "annoyingvillagers:compressed_diamond"
+  ],
+  "result": {
+    "id": "minecraft:diamond_block",
+    "count": 9
+  }
+}

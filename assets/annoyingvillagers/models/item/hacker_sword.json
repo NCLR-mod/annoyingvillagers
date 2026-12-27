@@ -1,0 +1,79 @@
+{
+  "textures": {
+    "particle": "annoyingvillagers:item/hacker_sword"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -45,
+        -90,
+        0
+      ],
+      "translation": [
+        0,
+        4.5,
+        0
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -45,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        4.5,
+        0
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -2,
+        75,
+        35
+      ],
+      "translation": [
+        0.25,
+        7,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -42,
+        82,
+        -10
+      ],
+      "translation": [
+        0.25,
+        7,
+        -1
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        -3.25,
+        0
+      ]
+    },
+    "head": {
+      "rotation": [
+        135,
+        90,
+        0
+      ],
+      "translation": [
+        0.25,
+        2.75,
+        -12.5
+      ],
+      "scale": [
+        1.6,
+        1.6,
+        1.6
+      ]
+    }
+  }
+}

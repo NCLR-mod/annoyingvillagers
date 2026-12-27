@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DND",
+    "NHN",
+    "DND"
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "N": "annoyingvillagers:dark_netherite",
+    "H": "minecraft:heart_of_the_sea"
+  },
+  "result": {
+    "id": "annoyingvillagers:blue_demon_chestplate",
+    "count": 1
+  }
+}
